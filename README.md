@@ -6,7 +6,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 Final-year IT student
+- 🎓 Final-year Computer Science (CyberSecurity) student
 - 💻 Passionate about Software Development
 - 🔐 Interested in Cybersecurity
 - 🌐 Learning Full-Stack Web Development
@@ -59,8 +59,7 @@
 
 ## 📫 Contact Me
 
-- Email: your-email@example.com
-- LinkedIn: *(Coming Soon)*
+- Email: nimesh1028@yahoo.com
 
 ---
 
