@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Hi there, I'm a Cybersecurity Specialist 👋</h1>
-  <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&color=blue&style=flat-square" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=Nimesh-Sivakumar&color=blue&style=flat-square" alt="Profile views" />
 </div>
 
 <br>
@@ -33,7 +33,7 @@
 ## 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Nimesh-Sivakumar&show_icons=true&theme=radical&hide_border=true" alt="GitHub Stats" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Nimesh-Sivakumar&theme=radical&hide_border=true" alt="GitHub Streak" />
 </div>
 
